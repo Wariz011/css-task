@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+ #property-display-1{
+ width: 300px;
+ height:auto;
+ padding: 20px;
+ background-color:dodgerblue;
+ border-top-left-radius:0;
+ border-top-right-radius:0;
+ align-content: center;
+  margin-bottom:30px;
+}
+.card-header{
+    margin-left:5px; 
+}
+.rum{
+    width: 100%;
+    height: 200px;
+    background-image:url('https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHByb2R1Y3R8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    /* margin-top:4px; */
+    align-content:center;
+    /* margin-left:1rem; */
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-width:thin;
+     border-width:thin;
+    border-style:ridge;
+    border-color:aqua
+}
+#property-display-2{
+    width: 300px;
+    height:auto;
+    padding:20px;
+    background-color:pink;
+    margin-bottom:30px;
+}
+.card-header{
+    margin-left:5px;
+}
+.ran{
+    width:100%;
+    height:200px;
+    background-image:url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cHJvZHVjdHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px; 
+    border-radius:8px;
+    border-width:thin;
+    border-style:ridge;
+    border-color: whitesmoke;  
+}
+#property-display-3{
+    width:300px;
+    height:auto;
+    background-color:darkslategray;
+    margin-bottom:5px;
+}
+.card-header{
+    margin-left:5px;
+}
+.rom{
+    width:100%;
+    height:200px;
+    background-image:url('https://plus.unsplash.com/premium_photo-1664392147011-2a720f214e01?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cHJvZHVjdHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    border-radius:8px;
+    border-width:thin;
+    border-style:ridge;
+    border-color:gray;
+}
+.card-body{
+    border:5px;
+    background-color:green;
+    text-align:center;
+    border-style:dotted;
+    width:60px;
+    text-align:center;
+}
+.dan{
+    font-size:medium;
+    color:honeydew;
+}
+.and{
+   padding:6px;
+   background-color:darkred;
+   width:53px;
+   border-radius:8px;
+   border-width:medium;
+}
+#first-and button:hover{
+    color:cadetblue;
+}
+#second-and button:hover{
+    color:darkgoldenrod;
+}
+#third-and button:hover{
+    color:grey;
+}
+#first-form{
+    background-color:darkcyan;
+    color: white;
+}
+#second-form{
+    background-color:darksalmon;
+    color:white;
+}
+#third-form{
+    background-color:grey;
+    color:white;
+}

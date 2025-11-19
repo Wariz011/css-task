@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAYOUT SYSTEM</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* 
+            rules to using FLEXBOX/FLEX
+            - first we need to set the display property to flex - display: flex;
+               - this will make the direct children of the container to be flex items
+               - by default the flex direction is row - flex-direction: row;
+               - we can change the direction to column - flex-direction: column;
+               - justify-content - to align the items horizontally (row)
+               - align-items - to align the items vertically - (column)
+        */
+        header{
+            display: flex;
+            justify-content: space-between;
+            background-color: navy;
+            color: white;
+            height: 60px;
+            padding: 0 40px;
+        }
+        .header-left{
+            /* background-color: red; */
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        .header-left nav ul{
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+        .header-left nav ul li a{
+            color: white;
+            text-decoration: none;
+        }
+        .header-right{
+            /* background-color: blue; */
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1>LAYOUT SYSTEM WITH FLEX AND GRID</h1> -->
+    <!-- first header -->
+    <header>
+        <div class="header-left">
+            <!-- we can add our logo and links here -->
+            <div class="logo">
+                <h1>Konato</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="">home</a>
+                    </li>
+                    <li>
+                        <a href="">property</a>
+                    </li>
+                    <li>
+                        <a href="">about</a>
+                    </li>
+                    <li>
+                        <a href="">contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-right">
+            <!-- we can add the number and the styling here -->
+            <div class="phone-no">Call Us: <span style="text-decoration: underline;">+10 (78) 356 3276</span></div>
+            <button>sign in</button>
+        </div>
+    </header>
+</body>
+</html>

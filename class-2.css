@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+header{
+    background-color:rgba(0, 255, 0, 0.123);
+    display:flex;
+    justify-content:space-between;
+    
+}
+.header-left{
+    display:flex;
+    gap:100px;
+    margin:17px 0 px 0;
+}
+.logo{
+    color:green;
+    font-size:larger;
+}
+ul{
+    display:flex;
+    gap:60px;
+    list-style:none;
+}
+a{
+    text-decoration:none;
+    color:black;
+    font-size:larger;
+}
+a:hover{
+    text-decoration:underline green;
+}
+.header-right{
+    margin:0 28px 0 0
+}
+.former{
+    height:50px;
+    width:150px;
+    border-radius:30px;
+    font-size:medium;
+    border-width:thin;
+}
+#former-2{
+    background-color:green;
+}
+#former-1:hover{
+    background-color:black;
+    color:white;
+}
+#former-2:hover{
+    background-color:black;
+    color:white
+}
+section{
+  background-color:rgba(0, 225, 0, 0.123);
+}
+.whatsapp{
+    max-width:1200px;
+    width:80%;
+    margin:0 auto;
+    padding:50px 0 0 0 
+}
+h1{
+  margin:0 0 10px 0;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size:50px;
+  color:rgba(0, 0, 0, 0.87);
+}
+.text{
+    margin: 0 0 10px 0;
+    font-size:large;
+}
+p{
+    font-size:small;
+    margin:0 0 40px 0
+}
+span{
+    text-decoration:underline;
+}
+.whatsapp-text-2{
+    background-color:white;
+    height:250px;
+    width:450px;
+    border-radius:20px;
+    padding:0 0 0 30px;
+}
+.microsoft-text{
+    display:flex;
+    gap:10px;
+    background-color:black;
+    color:white;
+    width:160px;
+    height:47px
+}
+h2{
+    padding: 30px 0 20px 0
+}
+#text-2{
+    font-size:large;
+    margin-bottom:15px;
+    padding: 0 0 20px 0
+}
+.microsoft-img{
+    background-image:url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAACUCAMAAAANv/M2AAAAqFBMVEUAAADo6OgApO//uQB/ugDyUCLb29vs7Ozx8fGbm5vJyckvLy/u6+jn6u707vrp4+Lm9/rxb1Pl5+Ov0urw2K8dp+/+ux18vewAoO//tQCOxez1z475+fnzMwBqsgCrzH7yShWTwkkAm/D2y37yRADvkX+EhIREREQ3NzchISF3d3dvb29dXV2+vr6rq6tSUlIQEBDtn5LxZkjyWTmJvTi10JLG2+rt3sdQZ63GAAADrklEQVR4nO2c65aTMBRGi6NJCOpoZ3RmNF5HoaGE1vv7v5k5ofcmwAgkLZ79i0Wy2s3plwRYq5lMEARBEARBEGTMZHmsybPQHm1JFnEkBDMIEcWLJLRRI0nKGaPRBsoYT09cO+e7xmtvnof2qmGpKF15CmBdc0rVMrSbi4wxoxgRHhczKbO8JKS6DMZOdEzOI2qUVSq3J7OS0+r0PJyZm8pZ8LncP5+khJ2qdQbOVJRbZTmPS6XiPFnyynoWUM8OjDkaraeJZVZGehwKfZJEJC9NQhi0SFnzIZ5RbDcBRUn1RTCi4qKaNmKwZqU+kukimOQBucnzus4xpJjpxXDbIRZQa+hQqBOZSBJOV4UEzGzNDtwIxIfD2lhG3v2spMaoSmsCw47Sw0VwBgOVpfpIEnIKS42ERK8G4dKkmxzPbzFERsGFlaI8avVPtvnptZHDeZKZgEBmEhEVfgVtpHqU0dgczsyAS229YN4TpoVUFQ8L1JBUS8feiNyngMshcFQyEX55hEJzczQ3S5+jG1ybML1EJR8SKTbV3UbAgoJGyEXGIhF6si7EajKbZDodlLjuMVI9RgUsOPo+xREhf+RrGbMwstjVz1wchHmmgxI6H5sKmrk4cj5bLda/CEiHnvWMNGRUKkiHM63ZnrQr+Z7YSMMtCHVPwXvSNHCoN9LwIFAjMwJp5c3Pyo50hNL/StKMrKY8fbQw0tLVsZrydHNmpGs+sqO04s1UDyUAPHQRd0foZ5qj+n5dfwRCW1C9+to9aNGvpmPX1ZIcvk70QWfpo5egw/OfVhqlfUljpluC0mcjjZluCUqfjTRmuiUobeWFHWh6bmd46aZMX3798sTCO2h7/9jGhyZnD5nuX9pDPFC6J+nGeRoz3VOlURozPbZKozRmemyVRmnM9NgqjdKY6W6V/mihTno6eKWbvuDy2/eXFn7opunPTzZ+NdZh+Epf2oGmqZ3hpcf5Lu+pHWh6ZqfxI4eX/n1lRbdMr638OQHpm0evLNxC08VrCxf3w0s3Zvrm9pGFz9B0d2HhrlHaQ6YfKu2j0ijtS7r3TDdLY6ZRelBpzDTGY2zSmGmMx9ikMdMYj7FJj/MZ8eqNjRtoun9r43r4Sjd+w1m+rBkAfJfnC5Q+G2nMdEtQGqUHlOYhBiLvKG3+vu4Z93/8WwKbM/hGdN78o/Re6h72dpDcszXjPeyyMlPHW+ANB2Wql928ZMpWuyMOj2Bpb7vZZGnshTT0/ioIgiAIgiAI8iD+AoU/tc+w3vVbAAAAAElFTkSuQmCC');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:35px;
+    height:35px;
+}
+#text-3{
+    padding:5px 0 0 0 
+}
+#changes{
+    font-size:large;
+}
+
+

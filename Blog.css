@@ -1,0 +1,129 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.blog-card{
+    border-width:medium;
+    border-style:groove;
+    border-color:gold;
+    border-radius:15px;
+    color:black;
+    padding-left:1rem;
+    margin-bottom:10px;
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.8);
+}
+#first-blog{
+    background-color:aqua;
+}
+#second-blog{
+    background-color:coral;
+}
+#third-blog{
+    background-color:cornflowerblue;
+}
+#first-blog h1:hover{
+color:cadetblue;
+}
+#second-blog h1:hover{
+  color:brown
+}
+#third-blog h1:hover{
+    color:deepskyblue
+}
+.ten{
+  color:crimson;
+  font-size:small
+} 
+.smith{
+color:indianred;
+font-size:small;
+}
+.dan{
+    color:cyan;
+    font-size:small
+}
+.ran{
+    color:pink;
+    border-radius:15px;
+    border-color:red;
+    border-width:medium;
+    border-style:dotted
+}
+.rum{
+    color: darkgrey;
+    border-radius:15px;
+    border-color:black;
+    border-width:medium;
+    border-style:dotted
+}
+.rin{
+    color:hotpink;
+    border-radius:15px;
+    border-color:white;
+    border-width:medium;
+    border-style:dotted
+}
+.tn{
+    border-radius:5rem;
+    border-width:medium;
+    border-style:inset;
+    border-color:red;
+    width:5rem;
+    text-align:center;
+}
+.tb{
+   border-radius:5rem;
+   border-width:medium;
+   border-style:outset; 
+   border-color:red;
+   width:5rem;
+   text-align:center;
+}
+.ta{
+    border-radius:5rem;
+    border-color:red;
+    border-style:ridge;
+    border-width:medium;
+    width:5rem;
+    text-align:center;
+}
+.thin{
+    width:19rem;
+    height:21rem;
+    background-image:url('https://images.unsplash.com/photo-1647617194144-3942ac1c4a5e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YSUyMGJsYWNrJTIwYmFieSUyMGJveXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500');
+     background-repeat:no-repeat;
+     background-position:center;
+     background-size:cover;
+     margin-left:1rem;
+     border-top-left-radius:2rem;
+     border-top-right-radius:2rem; 
+     border-bottom-left-radius:2rem; 
+     border-bottom-right-radius:2rem; 
+}
+.thing{
+    width:19rem;
+    height:21rem;
+    background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgcTcZhice6bhxrYEOyoeB1h8ZWRxU5Xzohg&s');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    margin-left:1rem;
+    border-top-left-radius:2rem;
+    border-top-right-radius:2rem;
+    border-bottom-left-radius:2rem;
+    border-bottom-right-radius:2rem;
+}
+.term{
+    width:19rem;
+    height:21rem;
+    background-image:url('https://media.istockphoto.com/id/2166408595/photo/group-asia-male-female-freelance-typing-write-prompt-ai-bot-it-app-smart-program-nomad-video.webp?a=1&b=1&s=612x612&w=0&k=20&c=zL6LEqi_inqOV9Yk4N4RQd_1kUSRA2RsLeMpm286yhU=');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    margin-left:1rem;
+    border-top-left-radius:2rem;
+    border-top-right-radius:2rem;
+    border-bottom-left-radius:2rem;
+    border-bottom-right-radius:2rem;
+}
