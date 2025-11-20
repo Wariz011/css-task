@@ -3,36 +3,18 @@
    padding:0;
    box-sizing:border-box;
 }
-#top-header{
-    background-color:gray;
-    padding-right:996px;
-    text-align:center;
-}
-.logo{
-    font-size:large;
-}
-span{
-    color:green;
-}
-.logo-2{
-    background-color:black;
-    color:gray;
-    border:15px;
-    border-width:1px;
-    padding-top:40px;
-    width:200px;
-}
 header{  
     display:flex;
     justify-content:space-between;
     background-color:white;
-    align-items:center
+    align-items:center;
 }
 ul{
     display:flex;
     gap:50px;
     list-style:none;
     padding:30px 0px 0px 60px;
+    margin: 0 0 80px 0
 }
 .heading{
     padding:60px 0px 20px 50px
@@ -60,3 +42,380 @@ a{
   padding-left: 40px;
 font-size:larger;
 }
+.editor-container{
+    max-width:1200px;
+    width:80%;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    margin-bottom:200px;
+}
+.editor-body{
+    background-image:url('https://media.istockphoto.com/id/1354884991/photo/shot-of-a-young-man-preparing-vegetables-to-cook-a-meal.jpg?s=612x612&w=0&k=20&c=rjFvgOO-CkM9jp21uPk8q0Yr4QpnspbdCWikEZI-A9w=');
+    height: 400px;;
+    width:100%;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+}
+.editor-pick-wright-up{
+    background-color:rgba(46, 9, 9, 0.068);
+    padding:40px;
+    font-family:sans-serif;
+}
+.font{
+    font-size:medium;
+    color: gray;
+    margin-bottom:10px;
+}
+h2{
+    margin-bottom:10px;
+}
+h1{
+    margin:0 0 15px 0
+}
+p{
+    color:gray;
+    margin-bottom:10px;
+}
+.editor-author{
+    margin:0 0 10px 0
+}
+.editor-date{
+    color:gray;
+}
+span{
+    color:gray;
+}
+.container{
+    max-width:1200px;
+    width:80%;
+    margin:0 auto
+}
+.politic-blog{
+    display:grid;
+    grid-template-columns:30% 70%;
+}
+#politic-blog-img-1{
+    background-image:url('https://plus.unsplash.com/premium_photo-1758653025255-12ff155d0a98?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8QSUyMHdvbWFuJTIwY2hlY2tpbmclMjBvdXQlMjBhJTIwYXJ0JTIwaW4lMjB0aGUlMjBtdXNldW18ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500');
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:cover;
+    width:100%;
+    height:210px;
+}
+h3{
+    margin:15px
+}
+p{
+    margin-bottom:60px;
+    color:gray
+}
+.politic-blog-text{
+    margin-bottom:0 0 30px 0;
+
+}
+span{
+    color:gray;
+}
+.politic-blog-date{
+    color:gray
+}
+#politic-blog-img-2{
+    background-image:url('https://media.istockphoto.com/id/2187408419/photo/tablet-office-and-black-woman-in-business-at-night-to-research-or-review-design-for-ads.webp?a=1&b=1&s=612x612&w=0&k=20&c=Ictws-CxrPM5NQm0xaC4SwmTzTcbwuF6dReCTtGXCPs=');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:210px;
+}
+#politic-blog-img-3{
+    background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbE7HrbWOnezzkKplxk75cIg6rOqrYnwrEyQy_pllVP1mtvcO1-J3je0Bpp3VMkSNxTB0&usqp=CAU');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:210px
+}
+.politic-blog-date{
+    margin-bottom:80px;
+}
+#editor-2{
+    margin:0 0 400px 0
+}
+
+#editor-2 .container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 1200px;
+    width: 80%;
+    margin: 0 auto;
+}
+.business-blog{
+    display:grid;
+    grid-template-columns:30% 70%
+}
+#business-blog-img-1{
+    background-image:url('https://plus.unsplash.com/premium_photo-1758653025255-12ff155d0a98?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8QSUyMHdvbWFuJTIwY2hlY2tpbmclMjBvdXQlMjBhJTIwYXJ0JTIwaW4lMjB0aGUlMjBtdXNldW18ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:210px;
+}
+.business-blog-date{
+    color:gray
+}
+#business-blog-img-2{
+    background-image:url('https://media.istockphoto.com/id/2187408419/photo/tablet-office-and-black-woman-in-business-at-night-to-research-or-review-design-for-ads.webp?a=1&b=1&s=612x612&w=0&k=20&c=Ictws-CxrPM5NQm0xaC4SwmTzTcbwuF6dReCTtGXCPs=');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:210px
+}
+#business-blog-img-3{
+    background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbE7HrbWOnezzkKplxk75cIg6rOqrYnwrEyQy_pllVP1mtvcO1-J3je0Bpp3VMkSNxTB0&usqp=CAU');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:210px;
+}
+.business-blog{
+    margin:0 0 30px 0
+}
+.pharagraph{
+   font-size:30px;
+   text-align:center;
+   font-weight:bolder;
+   text-decoration:underline;
+   color:black;
+   margin:0 0 100px 0
+}
+#editor-4{
+    margin:0 0 200px 0;
+}
+#editor{
+    margin:0 0 200px 0
+}
+.editors-container{
+    max-width:1200px;
+    width:80%;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+}
+#editor-img{
+    background-image:url('https://media.istockphoto.com/id/1354884991/photo/shot-of-a-young-man-preparing-vegetables-to-cook-a-meal.jpg?s=612x612&w=0&k=20&c=rjFvgOO-CkM9jp21uPk8q0Yr4QpnspbdCWikEZI-A9w=');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:400px
+}
+h1{
+    margin:0 0 15px 0;
+}
+h2{
+    color:gray;
+    margin:10px 0 10px 0;
+    font-size:medium
+}
+p{
+    margin:0 0 46px 10px;
+    color:gray;
+}
+.editor-author{
+    margin:0 0 10px 0;
+
+}
+span{
+    color:gray;
+}
+.editors-date{
+    color:gray
+}
+.container{
+ max-width:1200px;
+ width:80%;
+ margin:0 auto;
+ gap:30px;
+}
+#editor-3{
+margin:0 0 200px 0
+}
+#editor-3 .container{
+    display:grid;
+    grid-template-columns: 70% 30%;
+    gap:30px;
+}
+.editors-img{
+    background-image:url('https://plus.unsplash.com/premium_photo-1758653025255-12ff155d0a98?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8QSUyMHdvbWFuJTIwY2hlY2tpbmclMjBvdXQlMjBhJTIwYXJ0JTIwaW4lMjB0aGUlMjBtdXNldW18ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:190px;
+    margin-bottom:40px;
+}
+h2{
+    margin-bottom:0 0 10px 0;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+p{
+    margin:0 0 20px 0;
+}
+.editors-container-pick{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+#editors-img-2{
+    background-image:url('https://plus.unsplash.com/premium_photo-1758653025255-12ff155d0a98?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8QSUyMHdvbWFuJTIwY2hlY2tpbmclMjBvdXQlMjBhJTIwYXJ0JTIwaW4lMjB0aGUlMjBtdXNldW18ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:115px;
+    
+} 
+#editors-img-3{
+   background-image:url('https://media.istockphoto.com/id/2187408419/photo/tablet-office-and-black-woman-in-business-at-night-to-research-or-review-design-for-ads.webp?a=1&b=1&s=612x612&w=0&k=20&c=Ictws-CxrPM5NQm0xaC4SwmTzTcbwuF6dReCTtGXCPs=');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:115px;
+}
+#editors-img-4{
+  background-image:url('https://media.istockphoto.com/id/1354884991/photo/shot-of-a-young-man-preparing-vegetables-to-cook-a-meal.webp?a=1&b=1&s=612x612&w=0&k=20&c=hPnxujufy7N3fg7zCT2JyYzTYtNbBCbvVPqAPZxdPNI=');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:115px;  
+}
+#editors-pick{
+    display:grid;
+    grid-template-columns:33% 70%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size:small;
+    font-weight:lighter;
+}
+#trending{
+    display:flex;
+    gap:10px;
+}
+#editors-author{
+    padding:0 0 5px 44px;
+}
+#editors-date{
+    padding:0 0 55px 44px;
+    color:gray
+}
+#numbers{
+    font-size:33px;
+    color:rgba(0, 0, 0, 0.301)
+}
+#letters{
+    color:gray
+}
+h3{
+    margin:0 0 10px 0
+}
+.editors-date{
+    margin-bottom:50px;
+    color:gray
+}
+.editors-author{
+    padding:0 0 5px 0;
+}
+span{
+    color:gray;
+}
+h4{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size:larger;
+    margin:0 0 10px 0
+}
+.underline{
+    font-size:30px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode','Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin:0 0 50px 0;
+     text-decoration:underline;
+}
+.recent-container{
+    max-width:1200px;
+    width:80%;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:70% 30%;
+    gap:125px
+}
+.recent-news{
+    display:grid;
+    grid-template-columns:77% 35%;
+    margin-bottom:30px;
+}
+#recent-news-img{
+    background-image:url('https://plus.unsplash.com/premium_photo-1676479610722-1f855a4f0cac?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGljdHVyZSUyMG9mJTIwYSUyMGRvZ3xlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:160px;
+}
+h3{
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   margin:0 0 10px 0
+}
+p{
+    margin:0 0 20px 0
+}
+span{
+  color:gray
+}
+.recent-date{
+    color:grey;
+}
+.recent-author{
+    margin:0 0 10px 0
+}
+#recent-news-img-2{
+    background-image:url('https://media.istockphoto.com/id/1354884991/photo/shot-of-a-young-man-preparing-vegetables-to-cook-a-meal.webp?a=1&b=1&s=612x612&w=0&k=20&c=hPnxujufy7N3fg7zCT2JyYzTYtNbBCbvVPqAPZxdPNI=');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    width:100%;
+    height:160px
+}
+#recent-news-img-3{
+   background-image:url('https://media.istockphoto.com/id/1354884991/photo/shot-of-a-young-man-preparing-vegetables-to-cook-a-meal.webp?a=1&b=1&s=612x612&w=0&k=20&c=hPnxujufy7N3fg7zCT2JyYzTYtNbBCbvVPqAPZxdPNI=');
+   background-repeat:no-repeat;
+   background-position:center;
+   background-size:cover;
+   width:100%;
+   height:160px
+}
+.popular{
+   display:flex;
+   gap:20px;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#numbers{
+    font-size:33px;
+    color:rgba(0, 0, 0, 0.301)
+}
+#recent-author-1{
+   margin:0 0 10px 52px; 
+}
+#recent-date-1{
+    margin:0 0 25px 52px;
+    color:gray;
+}
+h2{
+   font-size:larger;
+   margin:0 0 15px 0
+}
+
